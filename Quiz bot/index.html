@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Web Basics Quiz</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container" role="application" aria-label="Web Basics Quiz">
+    <div class="topbar">
+      <div class="left-controls">
+        <button id="restartBtn" aria-label="Restart quiz">🔁 Restart</button>
+        <div style="display:flex;flex-direction:column;">
+          <strong style="font-size:16px">Web Basics Quiz</strong>
+          <span style="font-size:13px;color:var(--muted);margin-top:3px">Click the correct option</span>
+        </div>
+      </div>
+      <div id="progressText">Question 0 / 0</div>
+    </div>
+
+    <div class="content">
+      <div class="quiz-card" role="region" aria-live="polite">
+        <div class="meta-row">
+          <div>
+            <div class="title">Question</div>
+            <div class="subtitle" id="subtitleHint">Answer by clicking an option</div>
+          </div>
+          <div id="smallProgress" class="subtitle">0%</div>
+        </div>
+
+        <div id="typing" class="typing-indicator" style="display:none">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <div>Bot is typing...</div>
+        </div>
+
+        <div id="questionText" class="question">Loading…</div>
+
+        <div id="optionsGrid" class="options-grid" aria-label="Answer options"></div>
+
+        <div id="feedbackArea" style="margin-top:8px; min-height:36px"></div>
+
+        <div class="progress-wrap" aria-hidden="true">
+          <div style="font-size:13px;color:var(--muted);min-width:100px">Progress</div>
+          <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
